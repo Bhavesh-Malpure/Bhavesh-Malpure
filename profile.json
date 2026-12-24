@@ -1,0 +1,21 @@
+{
+  "username": "Bhavesh-Malpure",
+  "name": "Bhavesh Ashok Malpure",
+  "accent": "#FFDBBB",
+  "roles": ["AI Full-Stack Developer", "Backend Developer"],
+  "chips": ["@Bhavesh-Malpure"],
+  "headlines": ["I solve real-world problems with AI.", "I build agents that work in defined roles.", "AI to enhance people, not replace them."],
+  "about": "I love solving real-world problems with AI-powered solutions. I make agents act according to the requirements of different roles. The goal is not to replace humans, but to make tasks more efficient.",
+  "now": "pursuing B.Tech in IT. Diploma in Computer Tech, Govt. Polytechnic Nashik.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/malpure-bhavesh", "url": "https://www.linkedin.com/in/malpure-bhavesh/"},
+    {"kind": "github", "label": "GitHub", "handle": "Bhavesh-Malpure", "url": "https://github.com/Bhavesh-Malpure"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "WindLedger", "description": "Compares UK wind-power forecasts with actual generation.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Samanvay-Portal", "description": "Connects citizens, government, universities and industry on local problems.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Old-Car_Price_Prediction", "description": "Predicts used-car resale prices with Random Forest models.", "language": "Jupyter Notebook", "language_color": "#DA5B0B"}
+  ],
+  "tools": ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "FastAPI", "Java", "Python", "NumPy", "Pandas", "Matplotlib", "Seaborn", "scikit-learn", "LLM", "RAG", "LangChain", "LangGraph"]
+}
